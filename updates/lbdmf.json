@@ -12,6 +12,35 @@
     "urls": [],
     "releases": [
         {
+            "version": "1.3.6",
+            "state": "development",
+            "scope": "major feature",
+            "changes": "I am happy to publish a major release 1.3.6.
+
+Today I have made the decision to finally release the latest changes to the public.
+The Mac OS X for Arm dmg zip file contains an Apple signed version. The Windows
+versions are all not yet signed due to lack of money. So please feel free to read
+the project description and make a donation I finally have placed to allow me regular
+signing with Certum OSS code signing certificates.
+
+If these are finally got signed, I replace the corresponding files and rename them with
+a -signed ending in name.
+
+What has changed:
+
+Updated and fixed:
+
+* XSLT export and import settings in the properties pane were broken within the 32Bit and 64Bit
+  built using current code settings and wxWidgets 3.2.2.1
+* Again activated reverse engineering feature that was tested this time against a Sql Server database
+* New integration of Github repository without loss of the history and seamless syncing from within
+  my old CVS development setup (I still need - read on Github readme.md)
+* Integrated OBS build for openSuSE Tumbleweed that will create 32Bit and 64Bit versions where 64Bit
+  were tested",
+            "download": "https://sourceforge.net/projects/lbdmf/files/lbdmf/lbDMF-1.3.6/",
+            "published": "2026-11-26T17:45:00:00+0000"
+        },
+        {
             "version": "1.3.5",
             "state": "development",
             "scope": "major feature",
@@ -109,3 +138,4 @@
         }
     ]
 }
+
